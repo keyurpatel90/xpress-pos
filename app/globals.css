@@ -43,3 +43,25 @@
   .no-print { display: none !important; }
   body { background: #fff; }
 }
+
+/* Reporting Centre: full-page printable report (body.rp-print is set only on /app/reports/print) */
+@media print {
+  body.rp-print { background: #fff !important; }
+  body.rp-print aside,
+  body.rp-print .rp-hide-print,
+  body.rp-print .rp-no-print,
+  body.rp-print .no-print { display: none !important; }
+  body.rp-print main { height: auto !important; overflow: visible !important; }
+  body.rp-print .rp-print-wrap { max-width: none !important; padding: 0 !important; }
+  body.rp-print .rp-sheet { display: block !important; }
+  body.rp-print .rp-sheet > * + * { margin-top: 12px !important; }
+  body.rp-print .rp-sheet .card,
+  body.rp-print .rp-sheet figure,
+  body.rp-print .rp-sheet table { box-shadow: none !important; }
+  body.rp-print .rp-sheet figure,
+  body.rp-print .rp-sheet section { break-inside: avoid; }
+  body.rp-print .rp-sheet .overflow-x-auto,
+  body.rp-print .rp-sheet .overflow-y-auto { overflow: visible !important; max-height: none !important; }
+  body.rp-print .rp-sheet table { font-size: 10px !important; }
+}
+
