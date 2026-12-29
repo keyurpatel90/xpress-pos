@@ -170,7 +170,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       </aside>
 
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="flex h-14 shrink-0 items-center gap-3 border-b border-line bg-white px-3 lg:hidden">
+        <header className="rp-hide-print flex h-14 shrink-0 items-center gap-3 border-b border-line bg-white px-3 lg:hidden">
           <button onClick={() => setOpen(true)} className="rounded-lg p-2 hover:bg-field" aria-label="Open menu"><Icon name="bars" /></button>
           <span className="truncate font-display font-semibold">{current ? translateNavigation(language, current.href, current.label) : restaurant.name}</span>
           <span className="ml-auto"><Badge tone="brand">{ROLE_LABEL[role]}</Badge></span>
